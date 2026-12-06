@@ -1,0 +1,20 @@
+# Apache Superset Core (modern version without python-geohash)
+apache-superset>=5.0.0
+
+# Critical dependencies
+rich>=13.7.0
+pillow>=10.3.0
+cachetools>=5.3.0
+
+# DuckDB analytical engine and SQLAlchemy dialect
+duckdb>=1.1.0
+duckdb-engine>=0.13.0
+
+# Data processing
+pandas
+numpy
+pyarrow
+
+# WSGI server
+gunicorn>=22.0.0
+gevent>=24.2.1
